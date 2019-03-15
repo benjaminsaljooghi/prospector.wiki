@@ -19,3 +19,20 @@ https://www.nature.com/articles/s42003-018-0184-6
 # Jake's PPT
 
 See G Drive
+
+# HPC
+
+```
+Hi Benjamin,
+
+I have added you to the HPC cluster group, which will enable to to login. Instructions for connecting are here:
+
+http://eresearch-info.qut.edu.au/Guides/HPC/Connecting/
+
+Please note that this url only works if you are logged into QUT and on their network. When accessing remotely please first establish a VPN connection via sas.qut.edu.au.
+
+Desmond Schmidt
+Senior Research Support Specialist
+eResearch Office, Research and Commercialisation
+Queensland University of Technology (QUT)
+```
