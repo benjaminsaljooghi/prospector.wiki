@@ -16,13 +16,17 @@ https://www.nature.com/articles/nature21059
 New paper:
 https://www.nature.com/articles/s42003-018-0184-6
 
-From Jake
 
-http://science.sciencemag.org/content/337/6096/816
+# Jake
 
-# Jake's PPT
+See G Drive for PhD PPT
 
-See G Drive
+- http://science.sciencemag.org/content/337/6096/816
+- Jansen, R., van Embden, J. D. A., Gaastra, W., & Schouls, L. M. (2002). Identification of a Novel Family of Sequence Repeats among Prokaryotes. OMICS: A Journal of Integrative Biology, 6(1), 23–33. https://doi.org/10.1089/15362310252780816
+- Mojica, F. J. M., Díez-Villaseñor, C., Soria, E., & Juez, G. (2000). Biological significance of a family of regularly spaced repeats in the genomes of Archaea, Bacteria and mitochondria. Molecular Microbiology, 36(1), 244–246. https://doi.org/10.1046/j.1365-2958.2000.01838.x
+- Kunin, V., Sorek, R., & Hugenholtz, P. (2007). Evolutionary conservation of sequence and secondary structures in CRISPR repeats. Genome Biology, 8(4). https://doi.org/10.1186/gb-2007-8-4-r61
+- Godde, J. S., & Bickerton, A. (2006). The repetitive DNA elements called CRISPRs and their associated genes: Evidence of horizontal transfer among prokaryotes. Journal of Molecular Evolution, 62(6), 718–729. https://doi.org/10.1007/s00239-005-0223-z (edited) 
+
 
 # HPC
 
