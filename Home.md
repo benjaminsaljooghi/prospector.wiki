@@ -1,4 +1,6 @@
-# Literature Review
+# Literature
+
+### Dimitri
 
 French CRISPR database and analysis tools which may be a good start. The URL is - https://crisprcas.i2bc.paris-saclay.fr
 
@@ -16,11 +18,9 @@ https://www.nature.com/articles/nature21059
 New paper:
 https://www.nature.com/articles/s42003-018-0184-6
 
+### Jake
 
-# Jake
-
-See G Drive for PhD PPT
-
+- See G Drive for PhD PPT
 - http://science.sciencemag.org/content/337/6096/816
 - Jansen, R., van Embden, J. D. A., Gaastra, W., & Schouls, L. M. (2002). Identification of a Novel Family of Sequence Repeats among Prokaryotes. OMICS: A Journal of Integrative Biology, 6(1), 23–33. https://doi.org/10.1089/15362310252780816
 - Mojica, F. J. M., Díez-Villaseñor, C., Soria, E., & Juez, G. (2000). Biological significance of a family of regularly spaced repeats in the genomes of Archaea, Bacteria and mitochondria. Molecular Microbiology, 36(1), 244–246. https://doi.org/10.1046/j.1365-2958.2000.01838.x
