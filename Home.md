@@ -13,7 +13,7 @@ cd foo
 
 make -f Makefile.foo_app
 
-./foo -o
+./foo -help
 ```
 
 # Tools
