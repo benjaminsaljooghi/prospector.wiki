@@ -1,3 +1,21 @@
+# Dev
+
+```
+./configure --with-projects=/mnt/p/ncbi_cxx--22_0_0/scripts/project/blast/project.lst
+
+cd /mnt/p/ncbi_cxx--22_0_0/GCC700-DebugMT64/build && /usr/bin/make all_p
+
+mkdir foo
+
+ncbi_cxx--22_0_0/scripts/common/new_project.sh foo app/blast ncbi_cxx--22_0_0/GCC700-DebugMT64/build/
+
+cd foo
+
+make -f Makefile.foo_app
+
+./foo -o
+```
+
 # Tools
 
 - French CRISPR database and analysis tools which may be a good start. The URL is - https://crisprcas.i2bc.paris-saclay.fr
