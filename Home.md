@@ -13,6 +13,9 @@
 - New paper: https://www.nature.com/articles/s42003-018-0184-6
 - Discovery of SaCas9: https://www.nature.com/articles/nature14299
 - CRISPR family overview: https://royalsocietypublishing.org/doi/10.1098/rstb.2018.0087
+- CRISPR Disco - https://www.liebertpub.com/doi/10.1089/crispr.2017.0022
+- Structure and variation of CRISPR and CRISPR-flanking regions in deleted-direct repeat region Mycobacterium tuberculosis complex strains - https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-017-3560-6
+- Bacterial CRISPR Regions: General Features and their Potential for Epidemiological Molecular Typing Studies - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5925864/
 
 ### Jake
 
