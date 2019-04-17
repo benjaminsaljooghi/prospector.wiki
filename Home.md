@@ -1,10 +1,27 @@
 # Data
 
+
+
 ```
 https://www.ebi.ac.uk/genomes/phage.html
 ```
 
+
+
+
 # Dev
+
+### HPC
+
+```
+http://eresearch-info.qut.edu.au/Guides/HPC/Connecting/
+
+/work/cripsr_bio
+```
+
+
+### NCBI toolkit
+
 
 ```
 ./configure --with-projects=/mnt/p/ncbi_cxx--22_0_0/scripts/project/blast/project.lst
