@@ -57,6 +57,7 @@ make -f Makefile.foo_app
 - CRISPR Disco - https://www.liebertpub.com/doi/10.1089/crispr.2017.0022
 - Structure and variation of CRISPR and CRISPR-flanking regions in deleted-direct repeat region Mycobacterium tuberculosis complex strains - https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-017-3560-6
 - Bacterial CRISPR Regions: General Features and their Potential for Epidemiological Molecular Typing Studies - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5925864/
+- https://science.sciencemag.org/content/362/6411/236
 
 ### Jake
 
