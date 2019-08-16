@@ -24,7 +24,7 @@ http://eresearch-info.qut.edu.au/Guides/HPC/Connecting/
 
 
 ```
-./configure --with-projects=/mnt/p/ncbi_cxx--22_0_0/scripts/project/blast/project.lst
+./configure --with-projects=/mnt/p/ncbi_cxx--22_0_0/scripts/projects/blast/project.lst
 
 cd /mnt/p/ncbi_cxx--22_0_0/GCC700-DebugMT64/build && /usr/bin/make all_p
 
