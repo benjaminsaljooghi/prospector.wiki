@@ -34,6 +34,12 @@ ncbi_cxx--22_0_0/scripts/common/new_project.sh foo app/blast ncbi_cxx--22_0_0/GC
 
 cd foo
 
+```
+
+Configure the makefiles so that they point to to the built NCBI toolkit
+
+```
+
 make -f Makefile.foo_app
 
 ./foo -help
