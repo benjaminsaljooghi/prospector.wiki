@@ -22,26 +22,29 @@ http://eresearch-info.qut.edu.au/Guides/HPC/Connecting/
 
 ### NCBI toolkit
 
+NCBI = ncbi_cxx--22_0_0
+
+Configure toolkit for BLAST project.
+```
+NCBI/configure --with-projects=NCBI/scripts/projects/blast/project.lst
+
+Compile toolkit for configured project.
+```
+cd NCBI/GCC700-DebugMT64/build && make all_p
+```
 
 ```
-./configure --with-projects=/mnt/p/ncbi_cxx--22_0_0/scripts/projects/blast/project.lst
-
-cd /mnt/p/ncbi_cxx--22_0_0/GCC700-DebugMT64/build && /usr/bin/make all_p
-
 mkdir foo
+NCBI/scripts/common/new_project.sh foo app/blast NCBI/GCC700-DebugMT64/build/
+```
 
-ncbi_cxx--22_0_0/scripts/common/new_project.sh foo app/blast ncbi_cxx--22_0_0/GCC700-DebugMT64/build/
-
+```
 cd foo
-
+# Configure the makefiles so that they point to to the built NCBI toolkit (NCBI)
 ```
 
-Configure the makefiles so that they point to to the built NCBI toolkit
-
 ```
-
 make -f Makefile.foo_app
-
 ./foo -help
 ```
 
