@@ -27,6 +27,7 @@ NCBI = ncbi_cxx--22_0_0
 Configure toolkit for BLAST project.
 ```
 NCBI/configure --with-projects=NCBI/scripts/projects/blast/project.lst
+```
 
 Compile toolkit for configured project.
 ```
