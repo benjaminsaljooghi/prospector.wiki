@@ -11,14 +11,6 @@ https://www.ebi.ac.uk/genomes/phage.html
 
 # Dev
 
-### HPC
-
-```
-http://eresearch-info.qut.edu.au/Guides/HPC/Connecting/
-
-/work/cripsr_bio
-```
-
 
 ### NCBI toolkit
 
@@ -53,6 +45,18 @@ make -f Makefile.foo_app
 
 
 # HPC
+
+```
+http://eresearch-info.qut.edu.au/Guides/HPC/Connecting/
+
+/work/cripsr_bio
+```
+```
+http://eresearch-info.qut.edu.au/Guides/HPC/Connecting/
+
+/work/cripsr_bio
+```
+
 
 ```
 Hi Benjamin,
