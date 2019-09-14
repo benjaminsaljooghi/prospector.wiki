@@ -5,12 +5,12 @@
 - French CRISPR database and analysis tools which may be a good start. The URL is - https://crisprcas.i2bc.paris-saclay.fr
 - CRISPR finder and CRISPR Viewer can be downloaded for use offline from the same site - https://crisprcas.i2bc.paris-saclay.fr/Home/Download.
 
-# Tool Literature
+# Tool Lit
 
 - CRISPR Disco - https://www.liebertpub.com/doi/10.1089/crispr.2017.0022
 - CRISPRCasFinder - https://academic.oup.com/nar/article/46/W1/W246/5001162
 
-# Literature
+# Bio Lit
 
 - Classic Doudna paper: http://science.sciencemag.org/content/337/6096/816
 - Science paper from Jennifer Doudna’s group on the miniature Cas14: http://doi.org/10.1126/science.aav4294. The method described in the supplementary materials could be useful. 
