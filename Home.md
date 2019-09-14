@@ -27,11 +27,9 @@ Get source code for BLAST app
 ```
 mkdir foo
 NCBI/scripts/common/new_project.sh foo app/blast NCBI/GCC700-DebugMT64/build/
-```
-
-```
 cd foo
 ```
+
 At this point you need to configure the makefiles so that they point to to the built NCBI toolkit.
 
 Compile your BLAST app.
