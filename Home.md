@@ -9,10 +9,7 @@ https://www.ebi.ac.uk/genomes/phage.html
 
 
 
-# Dev
-
-
-### NCBI toolkit
+# NCBI toolkit
 
 NCBI = ncbi_cxx--22_0_0
 
