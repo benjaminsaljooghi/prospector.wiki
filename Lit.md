@@ -12,6 +12,7 @@
 
 # Bio Lit
 
+- *Origins and Evolutions of CRISPR Cas Systems*: https://royalsocietypublishing.org/doi/full/10.1098/rstb.2018.0087
 - Classic Doudna paper: http://science.sciencemag.org/content/337/6096/816
 - Science paper from Jennifer Doudna’s group on the miniature Cas14: http://doi.org/10.1126/science.aav4294. The method described in the supplementary materials could be useful. 
 - CasX: https://www.nature.com/articles/s41586-019-0908-x
