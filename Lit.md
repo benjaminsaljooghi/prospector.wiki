@@ -9,6 +9,7 @@
 
 - CRISPR Disco - https://www.liebertpub.com/doi/10.1089/crispr.2017.0022
 - CRISPRCasFinder - https://academic.oup.com/nar/article/46/W1/W246/5001162
+- CRISPRCasDb - https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkz915/5590637
 
 # Bio Lit
 
